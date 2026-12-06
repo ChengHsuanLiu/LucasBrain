@@ -5,7 +5,7 @@ name: "SpaceX"
 market: "US-NASDAQ"
 industry: "太空發射／LEO寬頻(Starlink)／AI運算基礎設施與模型(Colossus、Grok、X、Cursor)"
 created: 2026-10-12
-updated: 2026-10-14
+updated: 2026-12-06
 review_by: 2026-11-10
 tags: [investment/watchlist, us-stock, space, leo, starlink, ai-compute, starship]
 aliases: [SpaceX, SPCX, Space Exploration Technologies, Starlink, Starship, Colossus]
@@ -23,6 +23,7 @@ valuation_rating: "SELL"
 
 ## 🎯 投資建議與核心結論 (Summary)
 * **核心論點**：
+  - **⚠️ 2026-12-06 新增(🔴多口徑並列、多為二手)：(1)Nomura 11/27稱SpaceX自2H26起為NVIDIA最大客戶，2027年新增約7GW(區間5~10GW，占NVIDIA機櫃出貨20~40%)，總算力由約2.85GW增至約10GW，Musk 13GW+/最高20GW為上檔；Nomura假設「公司指引至少10GW」——與本頁既有「2027年底更接近10GW而非5GW」並列；(2)Bloomberg 11/30(轉述)：SpaceX 11/13向德州環境品質委員會(TCEQ)提出空氣許可申請，Starbase首期約US$240億超算園區規劃安裝約4.3GW Bloom Energy燃料電池，僅許可申請、無合約金額與交期，BE 11/30收盤+18.03%至US$192.42；Nomura Fig.8則列Starbase電力為「臨時燃氣渦輪(35台/750MW)+燃氣電廠+ESS」、算力「3?GW」，兩者電力方案不同(可能並存/分階段)；(3)Kessel(SemiAnalysis，經AI整理)：SpaceX客製Vera Rubin NVL72機櫃，只向NVIDIA採購GPU/CPU封裝，84層M10 Midplane取代NVLink銅纜，台光電EM-898K4、Foxconn組裝**（來源：[[20261129_211255_file.pdf]]、[[20261129_201104_text.md]]、[[20261201_084704_text.md]]、[[20261201_170715_text.md]]、[[20261201_202939_text.md]]）；詳見歷史筆記
   - **⚠️ 2026-10-14 新增：台新投顧《美股投資週報》(2026-10-12)——SpaceX擬再籌資US$400億元(US$300億投資級債券＋US$100億銀行貸款)，由Apollo主導、Pimco等分銷，預計2027年完成，用於採購NVIDIA晶片、全面押注Vera Rubin架構；2056年到期債券已跌至面值約85美分、利差逼近垃圾債(長天期債券殖利率比美債高約2.27個百分點)；10/9收盤US$162.6(+1.2%)，華爾街目標價US$217(隱含+33.5%)，52週區間US$104.8–225.6**（來源：`[[20261013_142320_file.pdf]]`第3頁，資料來源FactSet/Refinitiv，二手整理）：**融資背景**：6月上市後獲BBB投資級評級、已完成US$250億元投資級債券；本次400億元由Apollo主導，有助補強先前簡短簡報導致的機構信心不足、提升債券與貸款分銷效率；NVIDIA與華爾街聯合提供5,000億美元融資平台(最高25%晶片價值背書)是否惠及SpaceX為觀察點；馬斯克8月業績會表示公司已決定完全基於NVIDIA平台建設、重點採購Vera Rubin。**關注重點(報告列示)**：①400億元融資的定價與認購熱度、②NVIDIA融資平台背書、③財務揭露與BBB評級能否維持。**與頁面既有資料並列**：本頁Judy 10/11版Forward EV/Sales約25x、自估REDUCE，與台新週報「華爾街評等Buy、目標價217」並列，不合併；週報價格(10/9收盤162.6)與本頁10/11報告價162.57一致。
   - **⚠️ 2026-10-12 首次建頁（JudyInsight 10/11更新版）：SpaceX是全球唯一把「可重複使用發射(Falcon→Starship)、LEO寬頻(Starlink)、AI運算基礎設施與模型(Colossus/Grok/X/Cursor)」整合在同一家上市公司的業者**：2Q26營收**$7.8B(+92% YoY)**、Adjusted EBITDA **$3.5B(+191%)**、營業損失縮至**−$143M(−1.8%)**、淨損$541M；**Backlog季增72%至$47.5B**；2026-06完成史上最大IPO(淨額$85.7B，$135/股，2026-06-12上市，首日收$160.95)。成長由**Starlink(2025年營收$11.4B、營業利益$4.4B)**與**AI算力租賃**(Anthropic約$15B/年＋Google約$11B/年＋7月新簽$67億/6個月，已簽約年化約$39B)雙引擎驅動；2026-08-14完成$600億股票併購Cursor；2026-09-28 Starship Flight 14首度入軌並部署26顆V3；2026-10-06 FCC部分核准15,000顆D2D衛星。**估值面**：現價**$162.57**(2026-10-09收盤)→市值約**$2.21兆**(vendor 13.57B股，含1.30B股未歸屬Musk受限股；經濟股數約12.27B→$2.0兆)；**Forward EV/Sales約25.1x**(同業NVDA 10.2x/TSLA 13.1x/GOOG 7.5x/NBIS 8.7x/IRDM 6.8x平均約9.3x，**溢價約170%**)；TTM EV/Sales約93x；自估FY2026E/FY2027E GAAP EPS約**$0.22/$1.90**(共識−$0.08/$1.99，調整後口徑，信心度低)；分部加總(SOTP)區間約**$68–108/股**，「17–20倍未來12個月營收」參考區間約**$111–130**；**分析師共識目標價均值$221.07(38位：22強買、8買、5持有、3強賣)**，與Judy結論方向相反(GS Buy $205、JPM OW $225皆建立在2028–2029年AI/軌道算力兌現；MS $300、Barclays $254、Bernstein $248、RBC $225)。**Judy最終評等：REDUCE**(逢高減碼/不追價，非清倉)：同業溢價約170%、AI營收集中(客戶B占2Q26營收19.5%且合約90天可終止)、ARR $1,000億目標與已簽約約$75–85B有$15–25B缺口、2027年資本支出/融資缺口(約$260–320B)、鎖定期供給。
 * **評價裁決 (Valuation)**：`SELL`（本vault機械門檻：Forward P/E 85.6x>35；⚠️此門檻校準給台股供應鏈，套在極高成長美股意義有限；**並列**：Judy框架REDUCE、賣方共識目標價均值$221.07(偏多)、本頁不強行給單一結論，留待Lucas判斷）。更新日期：2026-10-12（資料時點：價量2026-10-09收盤）。
@@ -167,6 +168,32 @@ valuation_rating: "SELL"
 ---
 
 ## 📝 歷史筆記與會議紀要 (Notes & Memos)
+
+### 📌 [2026-12-06] SpaceX(SPCX)：Nomura 11/27算力/機櫃模型、Bloomberg Starbase燃料電池許可、Kessel Midplane (來源: [[20261129_211255_file.pdf]]、[[20261129_201104_text.md]]、[[20261201_084704_text.md]]、[[20261201_170715_text.md]]、[[20261201_202939_text.md]])
+
+**資料說明**：(1)Nomura《Asia AI Server》(11/27，Not rated，僅作客戶面分析)；(2)Bloomberg 11/30報導的轉述(`[[20261201_084704_text.md]]`，Lucas貼上的繁中轉述，非Bloomberg原文)；(3)「Kessel PCB」說明(`[[20261201_170715_text.md]]`)開頭為**AI生成的整理文字，轉述SemiAnalysis與媒體資訊**，非一手；(4)CCL專家12/01第13點(單一來源)。以下並列、不調和。
+
+#### A. Nomura 11/27：SpaceX算力與NVIDIA機櫃
+
+- **角色**：Nomura認為SpaceX自2H26起已是NVIDIA最大客戶，2027年將占NVIDIA機櫃出貨20~40%(對應新增5~10GW，base 7GW)；Neocloud+SpaceX占NVIDIA機櫃採購比例由2025年30%→2026年50~55%→2027年55~60%。**假設**：2027年新增7GW(vs「公司指引至少10GW」；另一段寫「目標13GW+(上檔20GW)，由2026年底近3GW增加，增量10GW約需30k座VR200」)——Nomura報告內對「公司指引」寫法前後不一(至少10GW 與 13GW+)，**本頁不選擇其一**。
+- **近期產能**：Colossus 1：0.3GW營運(約22萬顆H100)；Colossus 2(孟菲斯/Southaven MS)：2.55GW，目標2026年12月滿載(約120萬顆GB200/300)；合計約2.9GW，與Musk 2026年2.5~3GW計畫一致。
+- **新專案**：Starbase(德州Brownsville，2026-11宣布，2026-4Q開工，目標2027運轉)：算力約3GW(Nomura標示「?」)，初期投資>US$240億，臨時燃氣渦輪(35台/750MW)、燃氣電廠、ESS(Megapack)；SpaceX尚未揭露IT容量與首批GPU上線時間。Cochise County(亞利桑那，2026-11宣布)：初期投資約US$500億、747英畝、9棟建築分4期(各1.5GW電力容量)，施工申請書列全面完工6GW電力、算力約4.2GW(「?」)；**2026-12-09縣府公聽會(special-use application)**，電力協議與土地使用許可仍待核准——Nomura稱此為2027年目標的關鍵案。
+- **Nomura假設**：2027年SpaceX新增7.2GW算力，總量由2.85GW→約10GW；SpaceX/xAI在2027年「可能代表NVIDIA 20~40%機櫃出貨」，為對抗2027~28年各類逆風的「最大上檔」。選舉結果、BIS新規與NVIDIA領導層事件(黃仁勳11/23已復任)為擾動因素。
+
+#### B. Bloomberg 11/30(轉述)：Starbase 4.3GW Bloom Energy燃料電池
+
+- SpaceX 11/13向TCEQ提出空氣許可申請：Starbase首期約US$240億超算園區規劃安裝約4.3GW的Bloom Energy燃料電池，用於訓練Starmind軌道資料中心的AI模型；BE美股11/30收盤+18.03%至US$192.42、盤後再+8.84%至US$209.43；申請書未寫合約金額與交期，SpaceX與Bloom尚未公開回應。
+- 轉述者分析：4.3GW若成真，將超過Bloom與Oracle已簽的1.2GW、大於雙方總協議上限2.8GW、遠高於AEP替Google在懷俄明規劃的702MW；Bloom 3Q法說稱現有Fremont/Newark產線年產能上緣>5GW，此單接近全年產能；**這只是許可申請，US$240億是園區初期投資額，不是Bloom的訂單價**；德州電網排隊需數年，場內發電已寫進公文；短線股價已打滿預期，若無正式採購合約漲幅可能吐回。
+- **並列**：Nomura Fig.8 Starbase電力為「臨時燃氣渦輪35台/750MW」；許可申請書為4.3GW BE燃料電池——兩者**電力方案與規模不同**(可能是不同階段或不同用途：臨時 vs 長期)，未調和。Starbase算力Nomura標「3?GW」vs 燃料電池4.3GW發電容量(未必對應IT容量)——不可直接相除。台灣供應鏈關聯：貿聯(BE線束)、宏致(同類產品)，見[[3665貿聯]]。
+
+#### C. Kessel(SemiAnalysis傳聞，經AI整理)與專家
+
+- **Kessel**：SpaceX(含xAI)基於NVIDIA Vera Rubin NVL72自行設計的客製機架級AI系統，可用於地面資料中心及未來太空軌道運算；**Bypass L6**：只向NVIDIA採購GPU/CPU封裝，其餘機櫃架構、互連、零組件由SpaceX自主採購。
+- **以板代線**：Kessel以一塊大型高層數PCB Midplane取代NVL72機櫃內的NVLink銅纜模組(cable cartridges)，目的是提高組裝良率、簡化結構；**84層(42+42層)、M10等級材料**，SemiAnalysis形容為「縮小版Kyber(mini Kyber)」——NVIDIA Kyber原規劃156層M9 Midplane(良率瓶頸)，Kessel縮至72 GPU、84層(−46%)並升級M10保電性。
+- **供應鏈含義(轉述)**：高階CCL應用從GPU載板/OAM延伸至機櫃Midplane；市場傳「台系僅極少數具80層以上量產能力的龍頭廠」有機會拿單；84層搭配M10的壓合、鑽孔、阻抗控制仍極難，良率與量產時程是SpaceX AI基礎設施觀察指標。
+- **CCL專家12/01第13點**：「Kessel 84L(42+42L) Midplane $10,000~20,000/片，採用EM-898K4、Foxconn組裝」(EM-898K4＝台光電CCL料號；Wallace v70M另以「42芯板×US$800」估CCL材料價值，見[[6213聯茂]]與[[3_上游_CCL]])。
+- **本頁既有**：Starmind AI衛星(優化版Vera Rubin NVL72軌道運算)時程2027Q4首發、2028年顯著規模；Anthropic為算力客戶(約325,000顆NVIDIA GPU，每月US$12.5億至2029-05)；Nomura稱Anthropic已於2026-11-19完成IPO(本頁未驗證)。
+- **注意**：Kessel與「SpaceX AI衛星」的規格是否同一架構，原文僅稱「同時應用於地面與未來太空」，**待一手資料確認**。
 
 ### 📌 [2026-10-12] 大戶籌碼註記：安大戶SPCX由約5.3%降為0% (來源: [[20261012_155904_image.jpeg]]，安大戶持股截圖；歷史數字見`[[大戶籌碼追蹤]]`)
 * 安大戶(估算%口徑，基準約NT$2億)：2026-10-05 4.8M(2.4%)、10/06 11.0M(5.5%)、10/07 10.8M(5.4%)、**10/08 10.6M(5.3%)，10/12截圖列示SPCX 0.0%(同圖另列SPAL 0.0%、總計172.5%)**。
